@@ -5,10 +5,17 @@
         "source": "github",
         "repo": "openai/codex-plugin-cc"
       }
+    },
+    "thedotmack": {
+      "source": {
+        "source": "github",
+        "repo": "thedotmack/claude-mem"
+      }
     }
   },
   "enabledPlugins": {
-    "codex@openai-codex": true
+    "codex@openai-codex": true,
+    "claude-mem@thedotmack": true
   },
   "hooks": {
     "SessionStart": [

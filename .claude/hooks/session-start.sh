@@ -6,7 +6,13 @@ if [ "${CLAUDE_CODE_REMOTE:-}" != "true" ]; then
 fi
 
 if command -v codex >/dev/null 2>&1; then
-  exit 0
+  :
+else
+  npm install -g @openai/codex
 fi
 
-npm install -g @openai/codex
+if [ ! -d "$HOME/.claude/plugins/marketplaces/thedotmack" ]; then
+  npx --yes claude-mem@latest install --provider claude --ide claude-code
+fi
+
+npx --yes claude-mem@latest start
