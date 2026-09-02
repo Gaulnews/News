@@ -9,7 +9,8 @@
     "thedotmack": {
       "source": {
         "source": "github",
-        "repo": "thedotmack/claude-mem"
+        "repo": "thedotmack/claude-mem",
+        "ref": "v13.23.1"
       }
     }
   },
